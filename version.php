@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'availability_criteria_level';
-$plugin->release = '2022120101';
+$plugin->release = 2022120101;
 $plugin->version = 2022120101;
 $plugin->requires = 2020061500;
 $plugin->maturity = MATURITY_STABLE;
